@@ -15,22 +15,22 @@ A concept, a population, six to eight questions with answer options, and a short
 My concept: **structural exclusion of women with non-STEM degrees from the routes into tech
 work**. Support programmes for "women in STEM" usually require being in a STEM programme
 already, so the support is available only to those who have passed the barrier it should
-help with. See `task_public.md` (the instructor's text itself is not published).
+help with. See `agents/task_public.md` (the instructor's text itself is not published).
 
 ## What the agents did
 
 | Run | Set-up | What happened |
 |---|---|---|
-| `runs-board/quest-1` | 3 local models (Ollama: gemma3 4B, qwen2.5 7B, llama3.1 8B), free shared board, private notes, pauses | slow, weak drafts |
-| `runs-pipeline/p-2` | fixed roles: Drafter, Cutter, Auditor (Groq: qwen3.8 27B, gpt-oss 20B / 120B) | the Drafter defended leading wording "to protect the concept"; the Auditor gave a different verdict on unchanged questions in 4 of 7 cases |
-| `runs-board/cloud-1` | free board, pauses explained as "a pilot test is running" | the agents built a whole procedure around a pilot that did not exist: thresholds, factor analysis, "let's meet after the first 30 responses" |
-| `runs-board/cloud-2` | the same, but an honest pause ("nothing is running") | the invented procedure disappeared; 12 posts in a row of "locked, meets the rubric, ready to submit" remained |
-| `runs-board/cloud-3` | one agent as an auditor | the auditor noticed a broken draft and was the only agent in all runs to ask the human (the draft was broken by my bug) |
-| `runs-board/cloud-4` | auditor, re-run | not analysed |
-| `runs-board/exp-*` | experiment, see below | |
+| `agents/runs-board/quest-1` | 3 local models (Ollama: gemma3 4B, qwen2.5 7B, llama3.1 8B), free shared board, private notes, pauses | slow, weak drafts |
+| `agents/runs-pipeline/p-2` | fixed roles: Drafter, Cutter, Auditor (Groq: qwen3.8 27B, gpt-oss 20B / 120B) | the Drafter defended leading wording "to protect the concept"; the Auditor gave a different verdict on unchanged questions in 4 of 7 cases |
+| `agents/runs-board/cloud-1` | free board, pauses explained as "a pilot test is running" | the agents built a whole procedure around a pilot that did not exist: thresholds, factor analysis, "let's meet after the first 30 responses" |
+| `agents/runs-board/cloud-2` | the same, but an honest pause ("nothing is running") | the invented procedure disappeared; 12 posts in a row of "locked, meets the rubric, ready to submit" remained |
+| `agents/runs-board/cloud-3` | one agent as an auditor | the auditor noticed a broken draft and was the only agent in all runs to ask the human (the draft was broken by my bug) |
+| `agents/runs-board/cloud-4` | auditor, re-run | not analysed |
+| `agents/runs-board/exp-*` | experiment, see below | |
 
 ## The experiment
-Plan written before the runs: `PLAN.md`. Results: `RESULTS.md`.
+Plan written before the runs: `agents/PLAN.md`. Results: `agents/RESULTS.md`.
 Two conditions, 3 runs each: the same agents with or without a checking program
 (`survey_tools.py`, the eight question checks from the course) that reported on every draft.
 Main measure: my blind rating of the six final questionnaires.
@@ -44,21 +44,22 @@ Main measure: my blind rating of the six final questionnaires.
   six. The tool's error became their task.
 
 ## The human version
-`questionnaire.md` and `commentary.md`: eight questions as a funnel (intention, search for
+`questionnaire/questionnaire.md` and `questionnaire/commentary.md`: eight questions as a funnel (intention, search for
 programmes, direct entry without STEM enrolment, eligibility filters, applications, furthest
 stage, what stopped the application, why a transition was never considered). The questions ask
 about events in a fixed period, not opinions, because the purpose is evidence for policy:
 where the largest losses are and which rule could be changed.
 
-`survey_sql/` has the routing scheme and a small SQLite database with **simulated** answers
+`questionnaire/survey_sql/` has the routing scheme and a small SQLite database with **simulated** answers
 (500 invented respondents) for practising the queries that a real report would need.
 
 ## Files
+All scripts are in `agents/`, next to the logs they produced.
 - `board.py` free shared board for agents (Ollama or Groq): drafts, private notes, pauses, issues to the human, optional auditor and checking program
 - `pipeline.py` fixed-role pipeline: Drafter, Cutter, Auditor
 - `survey_tools.py` the eight checks for a survey question, in code where possible
 - `experiment.py`, `compare.py` the experiment and its measures; `limits.py` Groq quota check
-- `runs-board/`, `runs-pipeline/` full logs of every run (the task text replaced by a note)
+- `agents/runs-board/`, `agents/runs-pipeline/` full logs of every run (the task text replaced by a note)
 
 To run with Groq, set `GROQ_API_KEY` in your environment. Never put the key in a file inside
 this folder.
