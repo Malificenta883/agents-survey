@@ -41,9 +41,11 @@ Main measure: my blind rating of the six final questionnaires.
   program ended with no questionnaire at all. Without that run: 4.5 vs 4.0. **No support** for
   "the agents lack feedback, not ability".
 - The checking program had a bug: it counted the numbered points of the commentary as
-  questions. In the most-iterated run the agents noticed that the count was wrong, believed
-  the program anyway, and removed the commentary and the question numbers until it counted
-  six. The tool's error became their task.
+  questions. In the most-iterated run, the agent who had not written the commentary worked out
+  that the program was reading it as questions, and proposed a test: remove the commentary for
+  now. The test confirmed it. The run ended (15 posts) before the commentary was put back, and
+  the last version had also lost its question numbers, so the program found 0 questions.
+  Ten posts went into working around the program; no agent said "the program is wrong, ignore it".
 
 ## The human version
 `questionnaire/questionnaire.md` and `questionnaire/commentary.md`: eight questions as a funnel (intention, search for

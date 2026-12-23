@@ -27,10 +27,18 @@ Blind rating by Marharyta, done before the key was opened. Key opened afterwards
 - M5: one issue opened (checks-2), none reached the quorum.
 
 ## What happened in checks-1 (the most-iterated run, rated lowest of the real questionnaires)
-The checking program reported 12 questions where there were 6 (its bug). The agents took the
-program's word over their own count, spent the run trying to satisfy it, and in the end
-removed the commentary, the definitions and the question numbers so that the program would
-count six items. The tool's error became the agents' task (Goodhart's law; automation bias).
+The checking program reported 12 questions where there were 6 (its bug). Agent C had added the
+commentary as a numbered list (post 3) without mentioning it on the board. Agent A, a different
+agent, noticed the wrong count from post 4, first suspected hidden characters, and in post 13
+guessed that the program was reading the commentary; it proposed removing the commentary
+"temporarily, for a clean test". Agent B did so in post 14 (count: 6, guess confirmed) and Agent C
+made a "questions-only" version in post 15 that also lost the question numbers (count: 0). Both
+said the commentary would be put back afterwards; the run ended at 15 posts before that happened.
+Posts 4 to 13 went into changes meant to satisfy the program, and no agent proposed to treat the
+program's report as wrong and ignore it.
+
+Correction (23 December 2026): an earlier version of this section said the agents deleted the
+commentary to satisfy the program. The logs show it was a diagnostic test cut off by the post limit.
 
 ## What the rater's comments say
 Her main criticisms are about content, not mechanics: a drift toward "senior roles" that was
@@ -44,5 +52,6 @@ reality. None of these is among the mechanical checks the program can make.
 
 ## Honest summary
 With 3 runs per condition, one broken run, and a buggy checker, the experiment does not show
-that a checking program makes the questionnaires better. It does show one clear thing: agents
-treat a program's report as authority, even when it is wrong, and reshape the work to fit it.
+that a checking program makes the questionnaires better. In one run it shows agents spending
+much of their time working around a wrong report: one of them diagnosed the error and tested it,
+but none treated the report as something that could simply be ignored.
