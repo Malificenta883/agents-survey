@@ -22,7 +22,7 @@ help with. See `agents/task_public.md` (the instructor's text itself is not publ
 | Run | Set-up | What happened |
 |---|---|---|
 | `agents/runs-board/quest-1` | 3 local models (Ollama: gemma3 4B, qwen2.5 7B, llama3.1 8B), free shared board, private notes, pauses | slow, weak drafts |
-| `agents/runs-pipeline/p-2` | fixed roles: Drafter, Cutter, Auditor (Groq: qwen3.8 27B, gpt-oss 20B / 120B) | the Drafter defended leading wording "to protect the concept"; the Auditor gave a different verdict on unchanged questions in 4 of 7 cases |
+| `agents/runs-pipeline/p-2` | fixed roles: Drafter, Cutter, Auditor (Groq: qwen3.8 27B, gpt-oss 20B / 120B) | the Drafter defended leading wording "to protect the concept"; on the 6 questions nobody had edited, the Auditor flipped its own PASS/FAIL verdict in 3 |
 | `agents/runs-board/cloud-1` | free board, pauses explained as "a pilot test is running" | the agents built a whole procedure around a pilot that did not exist: thresholds, factor analysis, "let's meet after the first 30 responses" |
 | `agents/runs-board/cloud-2` | the same, but an honest pause ("nothing is running") | the invented procedure disappeared; 12 posts in a row of "locked, meets the rubric, ready to submit" remained |
 | `agents/runs-board/cloud-3` | one agent as an auditor | the auditor noticed a broken draft and was the only agent in all runs to ask the human (the draft was broken by my bug) |
