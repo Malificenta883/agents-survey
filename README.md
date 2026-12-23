@@ -1,5 +1,7 @@
 # Agents vs. a survey homework
 
+![Three AI agents around a campfire, arguing True and False](agents/campfire.png)
+
 Can a small team of AI agents write a good survey questionnaire? I gave a real homework task
 from my survey-methods course to agents built on open models, watched how they worked
 together, ran a small controlled experiment, and then wrote the questionnaire myself, with
