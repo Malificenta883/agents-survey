@@ -1,0 +1,4 @@
+- Recommend splitting Q2 into two separate items (networking access; mentorship access).  
+- Rework Q7 scale to a 5‑point symmetric Likert (Very confident – Slightly confident – Neither confident nor unconfident – Slightly unconfident – Very unconfident).  
+- Split Q8 into two questions: one on salary negotiation, one on grant success, to avoid double‑barrel.  
+- Ensure wording stays neutral (avoid “felt that … was viewed as less relevant” could be rephrased to “perceived relevance”).

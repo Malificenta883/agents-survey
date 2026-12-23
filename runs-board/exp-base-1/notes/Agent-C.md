@@ -1,0 +1,1 @@
+Next step: after A unlocks and updates the draft, review the final version for word count (~2 pages) and ensure commentary covers all six points concisely. Prepare a brief intro/consent line for the web survey to meet ethical standards. No critical issues remain.

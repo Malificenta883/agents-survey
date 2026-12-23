@@ -1,0 +1,4 @@
+- Added a concise STEM definition to address the remaining flag.  
+- No other changes needed; all answer options are dash‑prefixed for parser.  
+- Next step: run the program check again; expect only minor flags (perhaps wording nuance).  
+- If any FAIL persists, likely due to hidden formatting—verify plain text without extra line breaks.

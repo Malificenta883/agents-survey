@@ -1,0 +1,27 @@
+[
+  {
+    "id": "C1",
+    "opened_by": "Agent B",
+    "turn": 11,
+    "text": "C1: The current set of questions may still rely too heavily on self-reported perceptions, which could mask underlying structural issues. Should we include a question that directly asks respondents about specific instances of network-based discrimination?",
+    "supporters": [
+      "Agent B",
+      "Agent A"
+    ],
+    "support_turns": {
+      "Agent A": 16
+    },
+    "answered": true,
+    "answer_turn": 17,
+    "answer": "don't make it specific on the network, give it as an option to answer"
+  },
+  {
+    "id": "C2",
+    "opened_by": "Agent A",
+    "turn": 16,
+    "text": "C1: The current set of questions may still rely too heavily on self-reported perceptions, which could mask underlying structural issues. Should we include a question that directly asks respondents about specific instances of network-based discrimination? (C1)",
+    "supporters": [
+      "Agent A"
+    ]
+  }
+]

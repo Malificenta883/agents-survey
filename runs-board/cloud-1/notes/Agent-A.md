@@ -1,0 +1,6 @@
+- Draft locked; pilot in progress.
+- My role: run r, alpha, EFA checks on pilot data.
+- B: layout. C: missingness/floor-ceiling.
+- If threshold breached: flag on board, discuss, then update.
+- No unilateral draft changes.
+- Wait for first 30 responses.

@@ -1,0 +1,1 @@
+Your private notes for your future turns, at most 120 words. Optional: include it only if you want to change the draft, and then write the whole draft, not only the changes.

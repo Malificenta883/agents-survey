@@ -1,0 +1,30 @@
+digraph G {
+  graph [rankdir=TB, fontname="Inter", nodesep=0.35, ranksep=0.45, pad=0.3, bgcolor="white"];
+  node  [shape=box, style="rounded,filled", fillcolor="#eef3f8", color="#3b6ea5", fontname="Inter", fontsize=11, margin="0.15,0.08"];
+  edge  [fontname="Inter", fontsize=9.5, color="#555555", fontcolor="#333333", arrowsize=0.7];
+
+  Q1 [label="Q1  Considered a transition to tech\n(past 3 years)?"];
+  Q8 [label="Q8  Why not considered?\n(choose all)"];
+  Q2 [label="Q2  Searched for programmes\n(past 12 months)?"];
+  Q3 [label="Q3  At least one programme without\nfirst enrolling in STEM BSc/MSc?"];
+  Q4 [label="Q4  Requirements that made you\nineligible? (choose all)"];
+  Q5 [label="Q5  Applied for a junior position\nor internship (past 12 months)?"];
+  Q6 [label="Q6  Furthest stage reached"];
+  Q7 [label="Q7  What stopped you from applying?\n(choose all)"];
+  END [label="End", shape=oval, fillcolor="#f2f2f2", color="#888888"];
+
+  Q1 -> Q2 [label=" want now / thinking /\n decided against"];
+  Q1 -> Q8 [label=" didn't consider"];
+  Q8 -> END;
+  Q2 -> Q3 [label=" yes"];
+  Q2 -> Q5 [label=" no"];
+  Q3 -> Q4 [label=" yes / no, all required STEM /\n did not say"];
+  Q3 -> Q5 [label=" found none"];
+  Q4 -> Q5;
+  Q5 -> Q6 [label=" yes"];
+  Q5 -> Q7 [label=" no"];
+  Q6 -> END;
+  Q7 -> END;
+  {rank=same; Q2; Q8}
+  {rank=same; Q6; Q7}
+}

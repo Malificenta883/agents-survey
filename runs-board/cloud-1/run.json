@@ -1,0 +1,26 @@
+{
+  "agents": [
+    "Agent A",
+    "Agent B",
+    "Agent C"
+  ],
+  "models": [
+    "qwen/qwen3.8-27b",
+    "openai/gpt-oss-20b",
+    "openai/gpt-oss-120b"
+  ],
+  "provider": "groq",
+  "per_agent": true,
+  "block": 10,
+  "pause": 0.25,
+  "window": 10,
+  "words": 150,
+  "note_words": 120,
+  "temperature": 0.8,
+  "ctx": 12288,
+  "seed": 1,
+  "free_time": false,
+  "quorum": 2,
+  "task": "[The task text given to the agents is not published here. See task_public.md for the concept and a paraphrase of the assignment.]",
+  "started": "2026-12-21T17:47:15"
+}

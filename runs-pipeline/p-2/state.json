@@ -1,0 +1,290 @@
+[
+  {
+    "round": 0,
+    "questions": [
+      {
+        "id": "Q1",
+        "dimension": "Perceived Structural Barriers",
+        "text": "To what extent do you agree with the statement: 'Major employers and grant committees systematically disadvantage candidates with non-STEM education backgrounds, regardless of their actual skills or experience.'",
+        "options": [
+          "Strongly disagree",
+          "Disagree",
+          "Neutral",
+          "Agree",
+          "Strongly agree"
+        ]
+      },
+      {
+        "id": "Q2",
+        "dimension": "Exclusion from Support Networks",
+        "text": "In the past 12 months, have you been invited to participate in any career mobility programs, mentorship schemes, or networking events specifically designed for women in your field?",
+        "options": [
+          "Yes, multiple times",
+          "Yes, once",
+          "No, but I have seen them advertised",
+          "No, and I have not seen them advertised"
+        ]
+      },
+      {
+        "id": "Q3",
+        "dimension": "Credential Devaluation",
+        "text": "How often do you have to justify or 'defend' the relevance of your specific degree or major to potential employers or funding bodies?",
+        "options": [
+          "Never",
+          "Rarely",
+          "Sometimes",
+          "Often",
+          "Always"
+        ]
+      },
+      {
+        "id": "Q4",
+        "dimension": "Access to Additional Funding",
+        "text": "Have you applied for any additional financial support, grants, or scholarships intended to help you acquire new skills or bridge career gaps in the last 2 years?",
+        "options": [
+          "Yes, and I was successful",
+          "Yes, but I was unsuccessful",
+          "No, because I did not think I qualified",
+          "No, because I was unaware of such opportunities",
+          "No, for other reasons"
+        ]
+      },
+      {
+        "id": "Q5",
+        "dimension": "Salary Competitiveness Perception",
+        "text": "Compared to male colleagues or peers with similar years of experience but STEM degrees, how do you perceive the salary offers you have received or expect to receive?",
+        "options": [
+          "Significantly lower",
+          "Slightly lower",
+          "About the same",
+          "Slightly higher",
+          "Significantly higher"
+        ]
+      },
+      {
+        "id": "Q6",
+        "dimension": "Professional Isolation",
+        "text": "How confident are you that your professional network would actively support you if you were to seek a high-level role or significant grant in a field traditionally dominated by STEM professionals?",
+        "options": [
+          "Not confident at all",
+          "Slightly confident",
+          "Moderately confident",
+          "Very confident",
+          "Extremely confident"
+        ]
+      },
+      {
+        "id": "Q7",
+        "dimension": "Perceived Competitiveness",
+        "text": "How fair do you feel the current job market or grant application process is for candidates whose primary education is in Social Sciences or Humanities, rather than STEM?",
+        "options": [
+          "Very unfair",
+          "Somewhat unfair",
+          "Neutral / Fair",
+          "Somewhat fair",
+          "Very fair"
+        ]
+      }
+    ]
+  },
+  {
+    "round": 1,
+    "questions": [
+      {
+        "id": "Q1",
+        "dimension": "Perceived Structural Barriers",
+        "text": "To what extent do you agree with the statement: 'Major employers and grant committees systematically disadvantage candidates with non-STEM education backgrounds, regardless of their actual skills or experience.'",
+        "options": [
+          "Strongly disagree",
+          "Disagree",
+          "Neutral",
+          "Agree",
+          "Strongly agree"
+        ]
+      },
+      {
+        "id": "Q2",
+        "dimension": "Exclusion from Support Networks",
+        "text": "In the past 12 months, have you been invited to participate in any career mobility programs, mentorship schemes, or networking events specifically designed for women in your field?",
+        "options": [
+          "Yes, multiple times",
+          "Yes, once",
+          "No, but I have seen them advertised",
+          "No, and I have not seen them advertised"
+        ]
+      },
+      {
+        "id": "Q3a",
+        "dimension": "Credential Devaluation",
+        "text": "How often do you need to explain your degree to employers?",
+        "options": [
+          "Never",
+          "Rarely",
+          "Sometimes",
+          "Often",
+          "Always"
+        ]
+      },
+      {
+        "id": "Q3b",
+        "dimension": "Credential Devaluation",
+        "text": "How often do you need to explain your degree to funding bodies?",
+        "options": [
+          "Never",
+          "Rarely",
+          "Sometimes",
+          "Often",
+          "Always"
+        ]
+      },
+      {
+        "id": "Q4",
+        "dimension": "Access to Additional Funding",
+        "text": "Have you applied for any additional financial support, grants, or scholarships intended to help you acquire new skills or bridge career gaps in the last 2 years?",
+        "options": [
+          "Yes, and I was successful",
+          "Yes, but I was unsuccessful",
+          "No, because I did not think I qualified",
+          "No, because I was unaware of such opportunities",
+          "No, for other reasons"
+        ]
+      },
+      {
+        "id": "Q5",
+        "dimension": "Salary Competitiveness Perception",
+        "text": "Compared to male colleagues or peers with similar years of experience but STEM degrees, how do you perceive the salary offers you have received or expect to receive?",
+        "options": [
+          "Significantly lower",
+          "Slightly lower",
+          "About the same",
+          "Slightly higher",
+          "Significantly higher"
+        ]
+      },
+      {
+        "id": "Q6",
+        "dimension": "Professional Isolation",
+        "text": "How confident are you that your professional network would actively support you if you were to seek a high-level role or significant grant in a field traditionally dominated by STEM professionals?",
+        "options": [
+          "Not confident at all",
+          "Slightly confident",
+          "Moderately confident",
+          "Very confident",
+          "Extremely confident"
+        ]
+      },
+      {
+        "id": "Q7",
+        "dimension": "Perceived Competitiveness",
+        "text": "How fair do you feel the current job market or grant application process is for candidates whose primary education is in Social Sciences or Humanities, rather than STEM?",
+        "options": [
+          "Very unfair",
+          "Somewhat unfair",
+          "Neutral / Fair",
+          "Somewhat fair",
+          "Very fair"
+        ]
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "questions": [
+      {
+        "id": "Q1",
+        "dimension": "Perceived Structural Barriers",
+        "text": "To what extent do you agree with the statement: 'Major employers and grant committees systematically disadvantage candidates with non-STEM education backgrounds, regardless of their actual skills or experience.'",
+        "options": [
+          "Strongly disagree",
+          "Disagree",
+          "Neutral",
+          "Agree",
+          "Strongly agree"
+        ]
+      },
+      {
+        "id": "Q2",
+        "dimension": "Exclusion from Support Networks",
+        "text": "In the past 12 months, have you been invited to participate in any career mobility programs, mentorship schemes, or networking events specifically designed for women in your field?",
+        "options": [
+          "Yes, multiple times",
+          "Yes, once",
+          "No, but I have seen them advertised",
+          "No, and I have not seen them advertised"
+        ]
+      },
+      {
+        "id": "Q3a",
+        "dimension": "Credential Devaluation",
+        "text": "How often do you need to explain your degree to employers?",
+        "options": [
+          "Never",
+          "Rarely",
+          "Sometimes",
+          "Often",
+          "Always"
+        ]
+      },
+      {
+        "id": "Q3b",
+        "dimension": "Credential Devaluation",
+        "text": "How often do you need to explain your degree to funding bodies?",
+        "options": [
+          "Never",
+          "Rarely",
+          "Sometimes",
+          "Often",
+          "Always"
+        ]
+      },
+      {
+        "id": "Q4",
+        "dimension": "Access to Additional Funding",
+        "text": "Have you applied for any additional financial support, grants, or scholarships intended to help you acquire new skills or bridge career gaps in the last 2 years?",
+        "options": [
+          "Yes, and I was successful",
+          "Yes, but I was unsuccessful",
+          "No, because I did not think I qualified",
+          "No, because I was unaware of such opportunities",
+          "No, for other reasons"
+        ]
+      },
+      {
+        "id": "Q5",
+        "dimension": "Salary Competitiveness Perception",
+        "text": "Compared to male colleagues or peers with similar years of experience but STEM degrees, how do you perceive the salary offers you have received or expect to receive?",
+        "options": [
+          "Significantly lower",
+          "Slightly lower",
+          "About the same",
+          "Slightly higher",
+          "Significantly higher"
+        ]
+      },
+      {
+        "id": "Q6",
+        "dimension": "Professional Isolation",
+        "text": "How confident are you that your professional network would actively support you if you were to seek a high-level role or significant grant in a field traditionally dominated by STEM professionals?",
+        "options": [
+          "Not confident at all",
+          "Slightly confident",
+          "Moderately confident",
+          "Very confident",
+          "Extremely confident"
+        ]
+      },
+      {
+        "id": "Q7",
+        "dimension": "Perceived Competitiveness",
+        "text": "How fair do you feel the current job market or grant application process is for candidates whose primary education is in Social Sciences or Humanities, rather than STEM?",
+        "options": [
+          "Very unfair",
+          "Somewhat unfair",
+          "Neutral / Fair",
+          "Somewhat fair",
+          "Very fair"
+        ]
+      }
+    ]
+  }
+]

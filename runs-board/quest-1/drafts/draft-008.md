@@ -1,0 +1,11 @@
+**Revised Questions (Questions 1-6):**
+
+1. “To what extent do you feel your professional network provides you with access to high-level information, resources, and *decision-making opportunities* relevant to your career goals?” (Scale: 1 - Not at all, 7 - Very much)
+2. “Have you ever been denied opportunities or access to key projects or initiatives within your network, and if so, can you describe the circumstances – specifically, *who* were you denied access by (e.g., a specific individual, a committee, a department?)* briefly describe?” (Yes/No/Unsure – If Yes, briefly describe)
+3. “How often are you involved in strategic discussions or decision-making processes within your network – focusing on *whether your contributions are valued and utilized*?” (Daily/Weekly/Monthly/Rarely/Never)
+4. “Do you perceive a difference in the level of influence you have within your network compared to male colleagues – and if so, can you give a specific example of a situation where this difference manifested?” (Strongly Disagree - Strongly Agree)
+5. “To what extent does your professional network provide you with opportunities for mentorship and guidance, and do you feel these opportunities are equally available to all members of the network?” (Scale: 1 - Not at all, 7 - Very much)
+6. “Considering your network’s influence on your career trajectory, do you believe it has generally helped or hindered your advancement?” (Significantly Helped / Helped / Neutral / Hindered / Significantly Hindered – Please explain briefly.)
+
+<notes>
+I’m continuing to prioritize questions that elicit concrete data. The amendment to Q2 is vital – we need to move beyond simply “who” to understand the *mechanism* of exclusion. Question 5 – the mentorship question – directly addresses a key structural barrier. I'll keep a close eye on the responses to questions 1 & 4 to assess whether respondents are genuinely perceiving systemic differences, or just expressing personal frustrations. Let's keep refining! </notes>

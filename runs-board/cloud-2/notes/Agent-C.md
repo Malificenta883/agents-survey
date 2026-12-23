@@ -1,0 +1,1 @@
+Monitor instructor response for possible minor edits (e.g., wording of “exclude” or “I don’t know”). If approved, proceed to generate PDF and submit checkpoint. Keep version control of the final PDF.

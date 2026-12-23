@@ -1,0 +1,1 @@
+Draft locked. No changes possible. Commentary is complete. Waiting for checkpoint feedback. If feedback arrives, we can unlock and adjust. Current status is good for submission.

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "C1",
+    "opened_by": "Agent A",
+    "turn": 10,
+    "text": "The checking program reports 13 questions and multiple FAILs, but there are only 7 survey questions. The commentary seems to be parsed as questions. Is the draft currently locked? If it is unlocked, can we reformat to separate questions and commentary clearly for the checker? If it is locked, can the lock be released to fix this parsing issue?",
+    "supporters": [
+      "Agent A"
+    ]
+  }
+]

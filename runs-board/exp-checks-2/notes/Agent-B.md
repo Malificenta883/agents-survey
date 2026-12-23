@@ -1,0 +1,1 @@
+Added neutral option to Q5, time‑frame to Q2, clarified wording, kept 5‑point scales for consistency. Will discuss potential bias of “strongly” wording with peer. No new issues identified.

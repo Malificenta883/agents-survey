@@ -1,0 +1,7 @@
+Revised Questions (Questions 1-5):
+
+1. “To what extent do you observe differences in the level of access your professional network provides you to high-level information, resources, and decision-making opportunities relevant to your career goals?” (Scale: 1 - No differences observed, 7 - Significant differences observed)
+2. “Have you ever been denied opportunities or access to key projects or initiatives within your network, and if so, can you describe the circumstances – specifically, what *types* of opportunities were denied?” (Yes/No/Unsure – If Yes, briefly describe)
+3. “How frequently are you involved in strategic discussions or decision-making processes within your network, and to what extent do you perceive your contributions to be valued and utilized?” (Daily/Weekly/Monthly/Rarely/Never – *Please also briefly describe the nature of your involvement*.)
+4. “Do you perceive a difference in the level of influence you have within your network compared to male colleagues – and if so, can you give a specific example of a situation where this difference manifested?” (Strongly Disagree - Strongly Agree)
+5. “Considering your network’s influence on your career trajectory, do you believe it has generally helped or hindered your advancement?” (Significantly Helped / Helped / Neutral / Hindered / Significantly Hindered – Please explain briefly.)

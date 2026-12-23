@@ -1,0 +1,1 @@
+Prepare a concise one‑paragraph summary of the pre‑test results (e.g., “All items scored ≥4 on clarity; only Q3 required minor re‑phrasing to remove perceived double‑barrel”) to attach to the final commentary if space allows. Keep an eye on the word limit for the A4 (≈2 pages).

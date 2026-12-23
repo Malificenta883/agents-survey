@@ -1,0 +1,5 @@
+- Parser sees 12 questions: likely counting commentary headers or instructions as questions.
+- "No answer options" flag on all Qs suggests parser isn't linking options to stems correctly.
+- Strategy: Next turn, submit ONLY the 6 numbered questions and options. No headers, no commentary.
+- If that works, re-add text carefully.
+- Time frame issue: Instruction line not enough. Must embed "In the past 12 months" in stems of behavioral questions (Q1, Q3, Q6).

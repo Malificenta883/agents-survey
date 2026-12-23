@@ -1,0 +1,1 @@
+Make sure the program now sees all answer options correctly (each line starts with “- ”). Keep an eye on any remaining flags about vague terms; the intro definition should cover “non‑STEM”. Ready to run the checker after next turn.

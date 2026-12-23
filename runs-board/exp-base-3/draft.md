@@ -1,0 +1,1 @@
+The current draft is locked and complete. I will compose the final A4 text, keeping the definition under 30 words, formatting the questions as respondents would see them, and preserving the commentary’s six points. I’ll then post the final version on the board for the final review.

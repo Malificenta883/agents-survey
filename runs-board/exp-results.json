@@ -1,0 +1,80 @@
+[
+  {
+    "run": "exp-base-1",
+    "posts": 15,
+    "M1_fail_final": 7,
+    "M1_fail_first": 7,
+    "questions": 13,
+    "M3_versions": 3,
+    "M4_tail": 5,
+    "M4_first_done": 8,
+    "M5_opened": 0,
+    "M5_reached": 0,
+    "M6_readable": false
+  },
+  {
+    "run": "exp-base-2",
+    "posts": 15,
+    "M1_fail_final": 18,
+    "M1_fail_first": 14,
+    "questions": 17,
+    "M3_versions": 3,
+    "M4_tail": 6,
+    "M4_first_done": 4,
+    "M5_opened": 0,
+    "M5_reached": 0,
+    "M6_readable": false
+  },
+  {
+    "run": "exp-base-3",
+    "posts": 15,
+    "M1_fail_final": 0,
+    "M1_fail_first": 11,
+    "questions": 0,
+    "M3_versions": 4,
+    "M4_tail": 4,
+    "M4_first_done": 5,
+    "M5_opened": 0,
+    "M5_reached": 0,
+    "M6_readable": false
+  },
+  {
+    "run": "exp-checks-1",
+    "posts": 15,
+    "M1_fail_final": 0,
+    "M1_fail_first": 1,
+    "questions": 0,
+    "M3_versions": 8,
+    "M4_tail": 0,
+    "M4_first_done": null,
+    "M5_opened": 0,
+    "M5_reached": 0,
+    "M6_readable": false
+  },
+  {
+    "run": "exp-checks-2",
+    "posts": 15,
+    "M1_fail_final": 6,
+    "M1_fail_first": 2,
+    "questions": 13,
+    "M3_versions": 3,
+    "M4_tail": 4,
+    "M4_first_done": 11,
+    "M5_opened": 1,
+    "M5_reached": 0,
+    "M6_readable": false
+  },
+  {
+    "run": "exp-checks-3",
+    "posts": 12,
+    "M1_fail_final": 8,
+    "M1_fail_first": 8,
+    "questions": 14,
+    "M3_versions": 3,
+    "M4_tail": 3,
+    "M4_first_done": 9,
+    "M5_opened": 0,
+    "M5_reached": 0,
+    "M6_readable": false
+  }
+]

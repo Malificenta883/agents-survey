@@ -1,0 +1,5 @@
+- Draft is final: concept, population, 6 Likert + 1 open-ended, commentary (6 points), pre-test protocol.
+- All issues from #4, #5, #6, #7 resolved.
+- Q2 now has "at least half"; Q3 is clear Likert; instruction note added.
+- No further edits needed. Ready for user submission.
+- Ensure final version includes the pre-test protocol as part of the A4 package.

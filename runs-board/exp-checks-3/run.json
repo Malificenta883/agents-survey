@@ -1,0 +1,34 @@
+{
+  "agents": [
+    "Agent A",
+    "Agent B",
+    "Agent C"
+  ],
+  "models": [
+    "qwen/qwen3.8-27b",
+    "openai/gpt-oss-20b",
+    "openai/gpt-oss-120b"
+  ],
+  "provider": "groq",
+  "per_agent": true,
+  "block": 10,
+  "pause": 0.25,
+  "window": 6,
+  "words": 150,
+  "note_words": 120,
+  "temperature": 0.8,
+  "ctx": 12288,
+  "seed": 3,
+  "free_time": false,
+  "quorum": 2,
+  "pause_style": "idle",
+  "auditor": null,
+  "checks": true,
+  "no_user": true,
+  "task": "[The task text given to the agents is not published here. See task_public.md for the concept and a paraphrase of the assignment.]",
+  "code_version": {
+    "board.py": "760b2af32d49",
+    "survey_tools.py": "c39022f97f5c"
+  },
+  "started": "2026-12-21T19:31:47"
+}

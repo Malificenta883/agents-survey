@@ -1,0 +1,8 @@
+- Q1-Q4 use 5-point frequency scales (ordinal).
+- Q5 is nominal (Yes/No/No feedback/NA).
+- Q6 is nominal (multiple select).
+- Q7 is ordinal (Likert scale).
+- Q8 is ordinal (confidence scale).
+- Ensured Q2 splits networking/mentorship.
+- Ensured Q8 focuses on salary stability vs STEM peers, addressing the "structural" comparison.
+- Ready for C's audit on the visible text.

@@ -1,0 +1,5 @@
+- Time‑frame moved into each stem.  
+- All stems are single‑concept.  
+- No “or” constructions remain.  
+- Pre‑survey note and commentary removed for this test.  
+- If the program still flags failures, we’ll examine wording or add “prefer not to say” as option 0.

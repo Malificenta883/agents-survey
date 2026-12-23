@@ -1,0 +1,4 @@
+- Confirm skip‑logic: Q3a shown only if Q2 = “No, I never applied” or “I didn’t know”. Q3b shown only if Q2 = “Yes, accepted” or “Yes, rejected”.  
+- No demographic content added; wording remains neutral.  
+- Short debrief question could be added later if needed.  
+- Ready for submission.
