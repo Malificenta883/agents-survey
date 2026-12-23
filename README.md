@@ -50,6 +50,8 @@ stage, what stopped the application, why a transition was never considered). The
 about events in a fixed period, not opinions, because the purpose is evidence for policy:
 where the largest losses are and which rule could be changed.
 
+![Routing of the questionnaire: which question each answer leads to](questionnaire/survey_sql/routing.png)
+
 `questionnaire/survey_sql/` has the routing scheme and a small SQLite database with **simulated** answers
 (500 invented respondents) for practising the queries that a real report would need.
 
