@@ -17,7 +17,7 @@ work**. Support programmes for "women in STEM" usually require being in a STEM p
 already, so the support is available only to those who have passed the barrier it should
 help with. See `agents/task_public.md` (the instructor's text itself is not published).
 
-## What the agents did
+## What happened
 
 | Run | Set-up | What happened |
 |---|---|---|
